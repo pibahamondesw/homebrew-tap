@@ -1,6 +1,6 @@
 cask "worktreemanager" do
-  version "0.43.0"
-  sha256 "49918b0061db12ae3757fb5f4252fc2e7d30802cb5c525a264714ed74c84c995"
+  version "0.44.0"
+  sha256 "77aa8a32237c94b1bd21fa0f0de719eb3a352cda286dce2c50454e7195922487"
 
   url "https://github.com/pibahamondesw/WorktreeManager/releases/download/v#{version}/WorktreeManager_universal.app.tar.gz"
   name "WorktreeManager"
